@@ -36,6 +36,12 @@
 *.exe
 *.out
 *.app
+block-dodger
 
 # debug information files
 *.dwo
+
+#json
+*.json
+
+.cache/*
